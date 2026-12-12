@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "version": "1.0.0"
+  },
+  "inputs": {
+    "id": "5309"
+  },
+  "result": {
+    "id": 5309,
+    "state": "TX",
+    "title": "Clean Vehicle and Infrastructure Grants",
+    "text": "<p>The Texas Commission on Environmental Quality (TCEQ) administers the Emissions Reduction Incentive Grants (ERIG) Program as part of the Texas Emissions Reduction Plan (TERP). The ERIG program provides grants for various types of clean air projects to improve air quality in the state’s nonattainment areas and other affected counties. Eligible projects include those that involve replacement, retrofit, repower, or lease or purchase of new heavy-duty vehicles; alternative fuel dispensing infrastructure; idle reduction and electrification infrastructure; and alternative fuel use. For more information, including application periods, see the TCEQ <a href=\"https://www.tceq.texas.gov/airquality/terp/programs\">TERP</a> website.</p>\n<p>(Reference <a href='http://www.statutes.legis.state.tx.us/'>Texas Statutes, Health and Safety Code 386.101-386.117</a> and <a href='http://www.sos.state.tx.us/tac/index.shtml'>Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 3 Rule 114.620-114.629</a>)</p>",
+    "enacted_date": null,
+    "amended_date": null,
+    "plaintext": "The Texas Commission on Environmental Quality (TCEQ) administers the\nEmissions Reduction Incentive Grants (ERIG) Program as part of the Texas\nEmissions Reduction Plan (TERP). The ERIG program provides grants for\nvarious types of clean air projects to improve air quality in the\nstate's nonattainment areas and other affected counties. Eligible\nprojects include those that involve replacement, retrofit, repower, or\nlease or purchase of new heavy-duty vehicles; alternative fuel\ndispensing infrastructure; idle reduction and electrification\ninfrastructure; and alternative fuel use. For more information,\nincluding application periods, see the TCEQ\n[TERP](https://www.tceq.texas.gov/airquality/terp/programs) website.\n\n(Reference [Texas Statutes, Health and Safety Code 386.101-386.117](http://www.statutes.legis.state.tx.us/) and [Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 3 Rule 114.620-114.629](http://www.sos.state.tx.us/tac/index.shtml))",
+    "is_recent": false,
+    "seq_num": 25,
+    "type": "State Incentives",
+    "agency": "",
+    "significant_update_date": "6/18/2018",
+    "recent_update_or_new": "update",
+    "utility_id": null,
+    "county_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "technologies": [
+      "AFTMKTCONV",
+      "BIOD",
+      "ETH",
+      "ELEC",
+      "HY",
+      "IR",
+      "NG",
+      "PHEV",
+      "LPG"
+    ],
+    "technology_titles": [
+      "Aftermarket Conversions",
+      "Biodiesel",
+      "Ethanol",
+      "EVs",
+      "Hydrogen Fuel Cells",
+      "Idle Reduction",
+      "Natural Gas",
+      "PHEVs",
+      "Propane (LPG)"
+    ],
+    "categories": [
+      {
+        "code": "AFTMKTCONV",
+        "title": "Aftermarket Conversions",
+        "category_type": "tech"
+      },
+      {
+        "code": "STATION",
+        "title": "Alternative Fuel Infrastructure Operator",
+        "category_type": "user"
+      },
+      {
+        "code": "BIOD",
+        "title": "Biodiesel",
+        "category_type": "tech"
+      },
+      {
+        "code": "FLEET",
+        "title": "Commercial",
+        "category_type": "user"
+      },
+      {
+        "code": "ETH",
+        "title": "Ethanol",
+        "category_type": "tech"
+      },
+      {
+        "code": "ELEC",
+        "title": "EVs",
+        "category_type": "tech"
+      },
+      {
+        "code": "GNT",
+        "title": "Grants",
+        "category_type": "incentive"
+      },
+      {
+        "code": "HY",
+        "title": "Hydrogen Fuel Cells",
+        "category_type": "tech"
+      },
+      {
+        "code": "IR",
+        "title": "Idle Reduction",
+        "category_type": "tech"
+      },
+      {
+        "code": "NG",
+        "title": "Natural Gas",
+        "category_type": "tech"
+      },
+      {
+        "code": "IND",
+        "title": "Personal Vehicle Owner / Driver",
+        "category_type": "user"
+      },
+      {
+        "code": "PHEV",
+        "title": "PHEVs",
+        "category_type": "tech"
+      },
+      {
+        "code": "LPG",
+        "title": "Propane (LPG)",
+        "category_type": "tech"
+      }
+    ],
+    "types": [
+      {
+        "id": 3,
+        "title": "State Incentives",
+        "code": "STATEINC"
+      }
+    ],
+    "references": [
+      {
+        "description": "Texas Statutes, Health and Safety Code 386.101-386.117",
+        "url": "http://www.statutes.legis.state.tx.us/"
+      },
+      {
+        "description": "Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 3 Rule 114.620-114.629",
+        "url": "http://www.sos.state.tx.us/tac/index.shtml"
+      }
+    ],
+    "topics": [],
+    "status": null,
+    "status_date": null
+  }
+}

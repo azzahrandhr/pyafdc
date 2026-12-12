@@ -1,0 +1,12 @@
+{
+  "errors": [
+    "Invalid fuel types: NOT_A_FUEL"
+  ],
+  "error_details": [
+    {
+      "code": "INVALID_PARAM",
+      "status": "422",
+      "detail": "Invalid fuel types: NOT_A_FUEL"
+    }
+  ]
+}

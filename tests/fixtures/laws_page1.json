@@ -1,0 +1,848 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "total": 19,
+    "count": 5
+  },
+  "inputs": {
+    "jurisdiction": "TX",
+    "technology": "ELEC",
+    "limit": "5"
+  },
+  "result": [
+    {
+      "id": 5309,
+      "state": "TX",
+      "title": "Clean Vehicle and Infrastructure Grants",
+      "text": "<p>The Texas Commission on Environmental Quality (TCEQ) administers the Emissions Reduction Incentive Grants (ERIG) Program as part of the Texas Emissions Reduction Plan (TERP). The ERIG program provides grants for various types of clean air projects to improve air quality in the state’s nonattainment areas and other affected counties. Eligible projects include those that involve replacement, retrofit, repower, or lease or purchase of new heavy-duty vehicles; alternative fuel dispensing infrastructure; idle reduction and electrification infrastructure; and alternative fuel use. For more information, including application periods, see the TCEQ <a href=\"https://www.tceq.texas.gov/airquality/terp/programs\">TERP</a> website.</p>\n<p>(Reference <a href='http://www.statutes.legis.state.tx.us/'>Texas Statutes, Health and Safety Code 386.101-386.117</a> and <a href='http://www.sos.state.tx.us/tac/index.shtml'>Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 3 Rule 114.620-114.629</a>)</p>",
+      "enacted_date": null,
+      "amended_date": null,
+      "plaintext": "The Texas Commission on Environmental Quality (TCEQ) administers the\nEmissions Reduction Incentive Grants (ERIG) Program as part of the Texas\nEmissions Reduction Plan (TERP). The ERIG program provides grants for\nvarious types of clean air projects to improve air quality in the\nstate's nonattainment areas and other affected counties. Eligible\nprojects include those that involve replacement, retrofit, repower, or\nlease or purchase of new heavy-duty vehicles; alternative fuel\ndispensing infrastructure; idle reduction and electrification\ninfrastructure; and alternative fuel use. For more information,\nincluding application periods, see the TCEQ\n[TERP](https://www.tceq.texas.gov/airquality/terp/programs) website.\n\n(Reference [Texas Statutes, Health and Safety Code 386.101-386.117](http://www.statutes.legis.state.tx.us/) and [Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 3 Rule 114.620-114.629](http://www.sos.state.tx.us/tac/index.shtml))",
+      "is_recent": false,
+      "seq_num": 25,
+      "type": "State Incentives",
+      "agency": "",
+      "significant_update_date": "6/18/2018",
+      "recent_update_or_new": "update",
+      "utility_id": null,
+      "county_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "technologies": [
+        "AFTMKTCONV",
+        "BIOD",
+        "ETH",
+        "ELEC",
+        "HY",
+        "IR",
+        "NG",
+        "PHEV",
+        "LPG"
+      ],
+      "technology_titles": [
+        "Aftermarket Conversions",
+        "Biodiesel",
+        "Ethanol",
+        "EVs",
+        "Hydrogen Fuel Cells",
+        "Idle Reduction",
+        "Natural Gas",
+        "PHEVs",
+        "Propane (LPG)"
+      ],
+      "categories": [
+        {
+          "code": "AFTMKTCONV",
+          "title": "Aftermarket Conversions",
+          "category_type": "tech"
+        },
+        {
+          "code": "STATION",
+          "title": "Alternative Fuel Infrastructure Operator",
+          "category_type": "user"
+        },
+        {
+          "code": "BIOD",
+          "title": "Biodiesel",
+          "category_type": "tech"
+        },
+        {
+          "code": "FLEET",
+          "title": "Commercial",
+          "category_type": "user"
+        },
+        {
+          "code": "ETH",
+          "title": "Ethanol",
+          "category_type": "tech"
+        },
+        {
+          "code": "ELEC",
+          "title": "EVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "GNT",
+          "title": "Grants",
+          "category_type": "incentive"
+        },
+        {
+          "code": "HY",
+          "title": "Hydrogen Fuel Cells",
+          "category_type": "tech"
+        },
+        {
+          "code": "IR",
+          "title": "Idle Reduction",
+          "category_type": "tech"
+        },
+        {
+          "code": "NG",
+          "title": "Natural Gas",
+          "category_type": "tech"
+        },
+        {
+          "code": "IND",
+          "title": "Personal Vehicle Owner / Driver",
+          "category_type": "user"
+        },
+        {
+          "code": "PHEV",
+          "title": "PHEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "LPG",
+          "title": "Propane (LPG)",
+          "category_type": "tech"
+        }
+      ],
+      "types": [
+        {
+          "id": 3,
+          "title": "State Incentives",
+          "code": "STATEINC"
+        }
+      ],
+      "references": [
+        {
+          "description": "Texas Statutes, Health and Safety Code 386.101-386.117",
+          "url": "http://www.statutes.legis.state.tx.us/"
+        },
+        {
+          "description": "Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 3 Rule 114.620-114.629",
+          "url": "http://www.sos.state.tx.us/tac/index.shtml"
+        }
+      ],
+      "topics": [],
+      "status": null,
+      "status_date": null
+    },
+    {
+      "id": 6583,
+      "state": "TX",
+      "title": "Clean Fleet Grants",
+      "text": "<p>The Texas Commission on Environmental Quality (TCEQ) administers the Texas Clean Fleet Program (TCFP) as part of the Texas Emissions Reduction Plan (TERP). The TCFP provides grants to fleets to replace existing fleet vehicles with alternative fuel vehicles (AFVs) or hybrid electric vehicles (HEVs). An entity that operates a fleet of at least 75 vehicles and commits to operating at least 25% of total annual mileage in a Clean Transportation Zone may be eligible. Qualifying AFV or HEV replacements must reduce emissions of nitrogen oxides or other pollutants by at least 25% as compared to baseline levels and must replace vehicles that meet operational and fuel usage requirements. Neighborhood electric vehicles do not qualify. For more information, including current application periods, see the TCEQ <a href=\"https://www.tceq.texas.gov/airquality/terp/programs\">TERP</a> website.</p>\n<p>(Reference <a href='http://www.statutes.legis.state.tx.us/'>Texas Statutes, Health and Safety Code 386 and 392</a> and <a href='https://www.sos.state.tx.us/index.shtml'>Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 5 Rule 114.650-114.658</a>)</p>",
+      "enacted_date": "2009-06-19T00:00:00Z",
+      "amended_date": "2017-06-12T00:00:00Z",
+      "plaintext": "The Texas Commission on Environmental Quality (TCEQ) administers the\nTexas Clean Fleet Program (TCFP) as part of the Texas Emissions\nReduction Plan (TERP). The TCFP provides grants to fleets to replace\nexisting fleet vehicles with alternative fuel vehicles (AFVs) or hybrid\nelectric vehicles (HEVs). An entity that operates a fleet of at least 75\nvehicles and commits to operating at least 25% of total annual mileage\nin a Clean Transportation Zone may be eligible. Qualifying AFV or HEV\nreplacements must reduce emissions of nitrogen oxides or other\npollutants by at least 25% as compared to baseline levels and must\nreplace vehicles that meet operational and fuel usage requirements.\nNeighborhood electric vehicles do not qualify. For more information,\nincluding current application periods, see the TCEQ\n[TERP](https://www.tceq.texas.gov/airquality/terp/programs) website.\n\n(Reference [Texas Statutes, Health and Safety Code 386 and 392](http://www.statutes.legis.state.tx.us/) and [Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 5 Rule 114.650-114.658](https://www.sos.state.tx.us/index.shtml))",
+      "is_recent": false,
+      "seq_num": 30,
+      "type": "State Incentives",
+      "agency": "",
+      "significant_update_date": "8/10/2017",
+      "recent_update_or_new": "update",
+      "utility_id": null,
+      "county_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "technologies": [
+        "ELEC",
+        "HEV",
+        "HY",
+        "NG",
+        "PHEV",
+        "LPG"
+      ],
+      "technology_titles": [
+        "EVs",
+        "HEVs",
+        "Hydrogen Fuel Cells",
+        "Natural Gas",
+        "PHEVs",
+        "Propane (LPG)"
+      ],
+      "categories": [
+        {
+          "code": "FLEET",
+          "title": "Commercial",
+          "category_type": "user"
+        },
+        {
+          "code": "ELEC",
+          "title": "EVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "GNT",
+          "title": "Grants",
+          "category_type": "incentive"
+        },
+        {
+          "code": "HEV",
+          "title": "HEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "HY",
+          "title": "Hydrogen Fuel Cells",
+          "category_type": "tech"
+        },
+        {
+          "code": "NG",
+          "title": "Natural Gas",
+          "category_type": "tech"
+        },
+        {
+          "code": "PHEV",
+          "title": "PHEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "LPG",
+          "title": "Propane (LPG)",
+          "category_type": "tech"
+        }
+      ],
+      "types": [
+        {
+          "id": 3,
+          "title": "State Incentives",
+          "code": "STATEINC"
+        }
+      ],
+      "references": [
+        {
+          "description": "Texas Statutes, Health and Safety Code 386 and 392",
+          "url": "http://www.statutes.legis.state.tx.us/"
+        },
+        {
+          "description": "Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 5 Rule 114.650-114.658",
+          "url": "https://www.sos.state.tx.us/index.shtml"
+        }
+      ],
+      "topics": [],
+      "status": "amended",
+      "status_date": "2017-06-12"
+    },
+    {
+      "id": 6585,
+      "state": "TX",
+      "title": "Alternative Fuel Use and Vehicle Acquisition Requirements",
+      "text": "<p>State agency fleets with more than 15 vehicles, excluding emergency and law enforcement vehicles, may not purchase or lease a motor vehicle unless the vehicle uses natural gas, propane, ethanol or fuel blends of at least 85% ethanol (E85), methanol or fuel blends of at least 85% methanol (M85), biodiesel or fuel blends of at least 20% biodiesel (B20), or electricity (including plug-in hybrid electric vehicles). Waivers may be granted for fleets if the fleet will operate primarily in areas where neither the state agency or a supplier can reasonably be expected to establish adequate fueling infrastructure for these fuels or the agency is unable to obtain equipment or fueling facilities necessary to operate alternative fuel vehicles at a cost that is no greater than the net costs of using conventional fuels.</p>\n<p>Covered state agency fleets must consist of at least 50% of vehicles that are able to operate on alternative fuels and use these fuels at least 80% of the time the vehicles are driven. Covered state agencies may meet these requirements through the purchase of new vehicles or the conversion of existing vehicles. State agencies that purchase passenger vehicles or other ground transportation vehicles for general use must ensure that at least 25% of the vehicles purchased during any state fiscal biennium, other than exempted vehicles, meet or exceed federal Tier II, Bin 3 emissions standards.</p>\n<p>(Reference <a href='http://www.statutes.legis.state.tx.us/'>Texas Statutes, Government Code 2158.004-2158.009</a>)</p>",
+      "enacted_date": "2009-06-19T00:00:00Z",
+      "amended_date": null,
+      "plaintext": "State agency fleets with more than 15 vehicles, excluding emergency and\nlaw enforcement vehicles, may not purchase or lease a motor vehicle\nunless the vehicle uses natural gas, propane, ethanol or fuel blends of\nat least 85% ethanol (E85), methanol or fuel blends of at least 85%\nmethanol (M85), biodiesel or fuel blends of at least 20% biodiesel\n(B20), or electricity (including plug-in hybrid electric vehicles).\nWaivers may be granted for fleets if the fleet will operate primarily in\nareas where neither the state agency or a supplier can reasonably be\nexpected to establish adequate fueling infrastructure for these fuels or\nthe agency is unable to obtain equipment or fueling facilities necessary\nto operate alternative fuel vehicles at a cost that is no greater than\nthe net costs of using conventional fuels.\n\nCovered state agency fleets must consist of at least 50% of vehicles\nthat are able to operate on alternative fuels and use these fuels at\nleast 80% of the time the vehicles are driven. Covered state agencies\nmay meet these requirements through the purchase of new vehicles or the\nconversion of existing vehicles. State agencies that purchase passenger\nvehicles or other ground transportation vehicles for general use must\nensure that at least 25% of the vehicles purchased during any state\nfiscal biennium, other than exempted vehicles, meet or exceed federal\nTier II, Bin 3 emissions standards.\n\n(Reference [Texas Statutes, Government Code 2158.004-2158.009](http://www.statutes.legis.state.tx.us/))",
+      "is_recent": false,
+      "seq_num": 90,
+      "type": "Laws and Regulations",
+      "agency": "",
+      "significant_update_date": null,
+      "recent_update_or_new": "update",
+      "utility_id": null,
+      "county_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "technologies": [
+        "BIOD",
+        "ETH",
+        "ELEC",
+        "NG",
+        "PHEV",
+        "LPG"
+      ],
+      "technology_titles": [
+        "Biodiesel",
+        "Ethanol",
+        "EVs",
+        "Natural Gas",
+        "PHEVs",
+        "Propane (LPG)"
+      ],
+      "categories": [
+        {
+          "code": "REQ",
+          "title": "Acquisition / Fuel Use",
+          "category_type": "regulation"
+        },
+        {
+          "code": "BIOD",
+          "title": "Biodiesel",
+          "category_type": "tech"
+        },
+        {
+          "code": "ETH",
+          "title": "Ethanol",
+          "category_type": "tech"
+        },
+        {
+          "code": "ELEC",
+          "title": "EVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "GOV",
+          "title": "Government Entity",
+          "category_type": "user"
+        },
+        {
+          "code": "NG",
+          "title": "Natural Gas",
+          "category_type": "tech"
+        },
+        {
+          "code": "PHEV",
+          "title": "PHEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "LPG",
+          "title": "Propane (LPG)",
+          "category_type": "tech"
+        }
+      ],
+      "types": [
+        {
+          "id": 5,
+          "title": "Laws and Regulations",
+          "code": "LAWREG"
+        }
+      ],
+      "references": [
+        {
+          "description": "Texas Statutes, Government Code 2158.004-2158.009",
+          "url": "http://www.statutes.legis.state.tx.us/"
+        }
+      ],
+      "topics": [],
+      "status": "enacted",
+      "status_date": "2009-06-19"
+    },
+    {
+      "id": 11499,
+      "state": "TX",
+      "title": "Clean School Bus Grants",
+      "text": "<p>The Texas Commission on Environmental Quality (TCEQ) administers the Texas Clean School Bus (TCSB) Program as part of the Texas Emissions Reduction Plan (TERP). The TCSB program provides grants to public school districts and charter schools for the incremental costs to replace school buses or install diesel oxidation catalysts, diesel particulate filters, emission-reducing add-on equipment, and other emissions reduction technologies in qualified school buses. For more information, including application periods, see the TCEQ <a href=\"https://www.tceq.texas.gov/airquality/terp/programs\">TERP</a> website.</p>\n<p>(Reference <a href='https://www.sos.texas.gov/tac/index.shtml'>Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 4 Rule 114.640-114.648</a> and <a href='http://www.statutes.legis.state.tx.us/'>Texas Statutes, Health and Safety Code 390</a>)</p>",
+      "enacted_date": null,
+      "amended_date": "2017-06-12T00:00:00Z",
+      "plaintext": "The Texas Commission on Environmental Quality (TCEQ) administers the\nTexas Clean School Bus (TCSB) Program as part of the Texas Emissions\nReduction Plan (TERP). The TCSB program provides grants to public school\ndistricts and charter schools for the incremental costs to replace\nschool buses or install diesel oxidation catalysts, diesel particulate\nfilters, emission-reducing add-on equipment, and other emissions\nreduction technologies in qualified school buses. For more information,\nincluding application periods, see the TCEQ\n[TERP](https://www.tceq.texas.gov/airquality/terp/programs) website.\n\n(Reference [Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 4 Rule 114.640-114.648](https://www.sos.texas.gov/tac/index.shtml) and [Texas Statutes, Health and Safety Code 390](http://www.statutes.legis.state.tx.us/))",
+      "is_recent": false,
+      "seq_num": 40,
+      "type": "State Incentives",
+      "agency": "",
+      "significant_update_date": "8/10/2017",
+      "recent_update_or_new": "update",
+      "utility_id": null,
+      "county_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "technologies": [
+        "AFTMKTCONV",
+        "BIOD",
+        "ETH",
+        "ELEC",
+        "EFFEC",
+        "HY",
+        "NG",
+        "OTHER",
+        "PHEV",
+        "LPG"
+      ],
+      "technology_titles": [
+        "Aftermarket Conversions",
+        "Biodiesel",
+        "Ethanol",
+        "EVs",
+        "Fuel Economy / Efficiency",
+        "Hydrogen Fuel Cells",
+        "Natural Gas",
+        "Other",
+        "PHEVs",
+        "Propane (LPG)"
+      ],
+      "categories": [
+        {
+          "code": "AFTMKTCONV",
+          "title": "Aftermarket Conversions",
+          "category_type": "tech"
+        },
+        {
+          "code": "BIOD",
+          "title": "Biodiesel",
+          "category_type": "tech"
+        },
+        {
+          "code": "FLEET",
+          "title": "Commercial",
+          "category_type": "user"
+        },
+        {
+          "code": "ETH",
+          "title": "Ethanol",
+          "category_type": "tech"
+        },
+        {
+          "code": "ELEC",
+          "title": "EVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "EFFEC",
+          "title": "Fuel Economy / Efficiency",
+          "category_type": "tech"
+        },
+        {
+          "code": "GOV",
+          "title": "Government Entity",
+          "category_type": "user"
+        },
+        {
+          "code": "GNT",
+          "title": "Grants",
+          "category_type": "incentive"
+        },
+        {
+          "code": "HY",
+          "title": "Hydrogen Fuel Cells",
+          "category_type": "tech"
+        },
+        {
+          "code": "NG",
+          "title": "Natural Gas",
+          "category_type": "tech"
+        },
+        {
+          "code": "OTHER",
+          "title": "Other",
+          "category_type": "tech"
+        },
+        {
+          "code": "PHEV",
+          "title": "PHEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "LPG",
+          "title": "Propane (LPG)",
+          "category_type": "tech"
+        }
+      ],
+      "types": [
+        {
+          "id": 3,
+          "title": "State Incentives",
+          "code": "STATEINC"
+        }
+      ],
+      "references": [
+        {
+          "description": "Texas Administrative Code Title 30 Part 1 Chapter 114 Subchapter K Division 4 Rule 114.640-114.648",
+          "url": "https://www.sos.texas.gov/tac/index.shtml"
+        },
+        {
+          "description": "Senate Bill 1731, 2017",
+          "url": "http://www.capitol.state.tx.us/BillLookup/BillNumber.aspx"
+        },
+        {
+          "description": "Texas Statutes, Health and Safety Code 390",
+          "url": "http://www.statutes.legis.state.tx.us/"
+        }
+      ],
+      "topics": [],
+      "status": "amended",
+      "status_date": "2017-06-12"
+    },
+    {
+      "id": 11646,
+      "state": "TX",
+      "title": "Alternative Fuel Vehicle (AFV) Registration Tracking Program",
+      "text": "<p>The Texas Department of Motor Vehicles (Department) collects data on\nthe number of AFVs registered in the state. The Department must submit\nan <a\nhref=\"https://www.txdmv.gov/sites/default/files/report-files/FY_2025_Alternatively_Fueled_Vehicle_Report.pdf\">annual\nreport</a> to the Texas Legislature detailing the results of each data\ncollection year. The annual report must include information on electric,\nhybrid, compressed natural gas, and liquefied natural gas vehicle\nregistrations.</p>\n<p>(Reference <a href='http://www.statutes.legis.state.tx.us/'>Texas Statutes, Transportation Code 502.004</a>)</p>",
+      "enacted_date": "2015-06-16T00:00:00Z",
+      "amended_date": null,
+      "plaintext": "The Texas Department of Motor Vehicles (Department) collects data on the\nnumber of AFVs registered in the state. The Department must submit an\n[annual\nreport](https://www.txdmv.gov/sites/default/files/report-files/FY_2025_Alternatively_Fueled_Vehicle_Report.pdf)\nto the Texas Legislature detailing the results of each data collection\nyear. The annual report must include information on electric, hybrid,\ncompressed natural gas, and liquefied natural gas vehicle registrations.\n\n(Reference [Texas Statutes, Transportation Code 502.004](http://www.statutes.legis.state.tx.us/))",
+      "is_recent": false,
+      "seq_num": 87,
+      "type": "Laws and Regulations",
+      "agency": "",
+      "significant_update_date": "8/11/2015",
+      "recent_update_or_new": "new",
+      "utility_id": null,
+      "county_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "technologies": [
+        "ETH",
+        "ELEC",
+        "HEV",
+        "HY",
+        "NG",
+        "PHEV"
+      ],
+      "technology_titles": [
+        "Ethanol",
+        "EVs",
+        "HEVs",
+        "Hydrogen Fuel Cells",
+        "Natural Gas",
+        "PHEVs"
+      ],
+      "categories": [
+        {
+          "code": "ETH",
+          "title": "Ethanol",
+          "category_type": "tech"
+        },
+        {
+          "code": "ELEC",
+          "title": "EVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "HEV",
+          "title": "HEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "HY",
+          "title": "Hydrogen Fuel Cells",
+          "category_type": "tech"
+        },
+        {
+          "code": "NG",
+          "title": "Natural Gas",
+          "category_type": "tech"
+        },
+        {
+          "code": "OTHER",
+          "title": "Other",
+          "category_type": "user"
+        },
+        {
+          "code": "PHEV",
+          "title": "PHEVs",
+          "category_type": "tech"
+        },
+        {
+          "code": "REGIS",
+          "title": "Registration / Licensing",
+          "category_type": "regulation"
+        }
+      ],
+      "types": [
+        {
+          "id": 5,
+          "title": "Laws and Regulations",
+          "code": "LAWREG"
+        }
+      ],
+      "references": [
+        {
+          "description": "House Bill 735, 2015",
+          "url": "http://www.capitol.state.tx.us"
+        },
+        {
+          "description": "Texas Statutes, Transportation Code 502.004",
+          "url": "http://www.statutes.legis.state.tx.us/"
+        }
+      ],
+      "topics": [],
+      "status": "enacted",
+      "status_date": "2015-06-16"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "count": 46
+  },
+  "result": [
+    {
+      "category_type": "incentive",
+      "code": "GNT",
+      "title": "Grants",
+      "sort_order": 1,
+      "help_text": "Includes grants toward eligible project costs."
+    },
+    {
+      "category_type": "incentive",
+      "code": "TAX",
+      "title": "Tax Incentives",
+      "sort_order": 2,
+      "help_text": "Includes tax credits and exemptions."
+    },
+    {
+      "category_type": "incentive",
+      "code": "LOANS",
+      "title": "Loans and Leases",
+      "sort_order": 3,
+      "help_text": "Includes direct loans, loan guarantees, and leases."
+    },
+    {
+      "category_type": "incentive",
+      "code": "RBATE",
+      "title": "Rebates",
+      "sort_order": 4,
+      "help_text": "Includes rebates for the purchase of vehicles, sale of fuel, etc."
+    },
+    {
+      "category_type": "incentive",
+      "code": "EXEM",
+      "title": "Exemptions",
+      "sort_order": 5,
+      "help_text": "Exemptions from restrictions and requirements such as roadway weight limitations, parking fees, high-occupancy vehicle (HOV) lane access, and vehicle inspections."
+    },
+    {
+      "category_type": "incentive",
+      "code": "TOU",
+      "title": "Time-of-Use Rate",
+      "sort_order": 6,
+      "help_text": "A time-of-use rate is an electricity rate schedule that adjusts the price of electricity based on when it is used. Prices rise during peak demand periods and fall during low demand periods."
+    },
+    {
+      "category_type": "incentive",
+      "code": "OTHER",
+      "title": "Other",
+      "sort_order": 99,
+      "help_text": "Includes discounts/rate reductions, technical assistance, etc."
+    },
+    {
+      "category_type": "regulation",
+      "code": "REQ",
+      "title": "Acquisition / Fuel Use",
+      "sort_order": 10,
+      "help_text": "Includes alternative fuel/advanced vehicle acquisition requirements and alternative fuel use requirements."
+    },
+    {
+      "category_type": "regulation",
+      "code": "DREST",
+      "title": "Driving / Idling",
+      "sort_order": 11,
+      "help_text": "Vehicle operation regulations such as idling restrictions or limited access to roadways."
+    },
+    {
+      "category_type": "regulation",
+      "code": "REGIS",
+      "title": "Registration / Licensing",
+      "sort_order": 12,
+      "help_text": "Includes vehicle registration/licensing, fuel use and dispensing permitting, fuel production licensing, fuel dispenser labeling, and vehicle conversion certification requirements."
+    },
+    {
+      "category_type": "regulation",
+      "code": "EVFEE",
+      "title": "EV Registration Fee",
+      "sort_order": 13,
+      "help_text": "A registration fee that states may require hybrid electric vehicle, plug-in hybrid electric vehicle, and all-electric vehicle owners to pay in addition to standard vehicle registration fees. These types of fees are being used to offset lost gas tax revenue from electric vehicles."
+    },
+    {
+      "category_type": "regulation",
+      "code": "FUEL",
+      "title": "Fuel Taxes",
+      "sort_order": 14,
+      "help_text": "Alternative fuel tax rates, primarily those that differ from conventional fuel tax rates."
+    },
+    {
+      "category_type": "regulation",
+      "code": "STD",
+      "title": "Fuel Production / Quality",
+      "sort_order": 15,
+      "help_text": "Includes ASTM specifications and carbon intensity standards."
+    },
+    {
+      "category_type": "regulation",
+      "code": "RFS",
+      "title": "Renewable Fuel Standard / Mandate",
+      "sort_order": 16,
+      "help_text": "A renewable fuel standard requires that a specific percentage of the total fuel sold be renewable. A renewable fuel mandate requires that each gallon of fuel sold have a certain renewable content percentage."
+    },
+    {
+      "category_type": "regulation",
+      "code": "AIRQEMISSIONS",
+      "title": "Air Quality",
+      "sort_order": 17,
+      "help_text": "Includes vehicle standards and regulations."
+    },
+    {
+      "category_type": "regulation",
+      "code": "CCEINIT",
+      "title": "Energy Initiatives",
+      "sort_order": 18,
+      "help_text": "Programs and initiatives aimed at promoting energy independence."
+    },
+    {
+      "category_type": "regulation",
+      "code": "UTILITY",
+      "title": "Utility Definition",
+      "sort_order": 19,
+      "help_text": "The definition of a regulated public utility, as pertaining to the resale of electricity and alternative fuels for vehicles."
+    },
+    {
+      "category_type": "regulation",
+      "code": "BUILD",
+      "title": "Building Codes",
+      "sort_order": 20,
+      "help_text": "Building codes are a set of rules that specify design and construction standards for buildings and structures."
+    },
+    {
+      "category_type": "regulation",
+      "code": "RTC",
+      "title": "Right-to-Charge",
+      "sort_order": 21,
+      "help_text": "Right-to-charge laws provide residents at multifamily dwellings, condominium owners associations, and homeowners associations with the right to install an electric vehicle charging station for personal use."
+    },
+    {
+      "category_type": "regulation",
+      "code": "OTHER",
+      "title": "Other",
+      "sort_order": 99,
+      "help_text": "Includes requirements to promulgate rules, study groups/committees, etc."
+    },
+    {
+      "category_type": "tech",
+      "code": "BIOD",
+      "title": "Biodiesel",
+      "sort_order": 0,
+      "help_text": "Biodiesel is produced from a range of vegetable oils and animal fats. Pure biodiesel (B100) or biodiesel blended with petroleum diesel can be used to fuel diesel vehicles."
+    },
+    {
+      "category_type": "tech",
+      "code": "ETH",
+      "title": "Ethanol",
+      "sort_order": 1,
+      "help_text": "Ethanol is made from various plant materials, such as corn. Ethanol is blended with gasoline to fuel vehicles (e.g., E85 is a blend of 85% ethanol and 15% gasoline)."
+    },
+    {
+      "category_type": "tech",
+      "code": "NG",
+      "title": "Natural Gas",
+      "sort_order": 2,
+      "help_text": "Natural gas is a mixture of hydrocarbons. Natural gas can be stored onboard a vehicle as a gas (compressed natural gas, CNG) or a liquid (liquefied natural gas, LNG)."
+    },
+    {
+      "category_type": "tech",
+      "code": "LPG",
+      "title": "Propane (LPG)",
+      "sort_order": 3,
+      "help_text": "Liquefied petroleum gas (LPG), or propane, is a three-carbon alkane gas produced as a by-product of natural gas processing or crude oil refining."
+    },
+    {
+      "category_type": "tech",
+      "code": "HY",
+      "title": "Hydrogen Fuel Cells",
+      "sort_order": 4,
+      "help_text": "Hydrogen can be used to power fuel cells that generate electricity to run a vehicle&#39;s motor."
+    },
+    {
+      "category_type": "tech",
+      "code": "ELEC",
+      "title": "EVs",
+      "sort_order": 5,
+      "help_text": "Electric vehicles (EVs) use batteries or other energy storage devices to store electricity to power the vehicle&#39;s motor."
+    },
+    {
+      "category_type": "tech",
+      "code": "PHEV",
+      "title": "PHEVs",
+      "sort_order": 6,
+      "help_text": "Plug-in hybrid electric vehicles (PHEVs) are equipped with batteries that can be charged by plugging into an electrical outlet."
+    },
+    {
+      "category_type": "tech",
+      "code": "HEV",
+      "title": "HEVs",
+      "sort_order": 7,
+      "help_text": "Hybrid electric vehicles (HEVs) combine the internal combustion engine of a conventional vehicle with the battery and electric motor of an electric vehicle."
+    },
+    {
+      "category_type": "tech",
+      "code": "NEVS",
+      "title": "NEVs",
+      "sort_order": 8,
+      "help_text": "Neighborhood electric vehicles (NEVs) are small electric vehicles typically limited to speeds of less than 35 miles per hour."
+    },
+    {
+      "category_type": "tech",
+      "code": "RD",
+      "title": "Renewable Diesel",
+      "sort_order": 9,
+      "help_text": "Renewable diesel is a hydrocarbon fuel, derived from biomass. Pure renewable diesel can be used independently, blended with biodiesel, or blended with petroleum diesel to fuel diesel vehicles."
+    },
+    {
+      "category_type": "tech",
+      "code": "AFTMKTCONV",
+      "title": "Aftermarket Conversions",
+      "sort_order": 10,
+      "help_text": "Aftermarket conversions refer to original equipment manufacturer vehicles altered to operate on another fuel type, such as propane, natural gas, ethanol, or electricity."
+    },
+    {
+      "category_type": "tech",
+      "code": "EFFEC",
+      "title": "Fuel Economy / Efficiency",
+      "sort_order": 11,
+      "help_text": "Fuel economy or fuel efficiency is the distance a vehicle travels per unit of fuel used and is commonly measured in miles per gallon (mpg)."
+    },
+    {
+      "category_type": "tech",
+      "code": "IR",
+      "title": "Idle Reduction",
+      "sort_order": 12,
+      "help_text": "Idle reduction is a decrease in the time or frequency that an engine runs while the vehicle is at rest."
+    },
+    {
+      "category_type": "tech",
+      "code": "AUTONOMOUS",
+      "title": "Connected and Autonomous Vehicles",
+      "sort_order": 13,
+      "help_text": "Autonomous vehicles are also known as driverless or self-driving cars."
+    },
+    {
+      "category_type": "tech",
+      "code": "OTHER",
+      "title": "Other",
+      "sort_order": 99,
+      "help_text": "Includes emerging fuel types and additional technologies."
+    },
+    {
+      "category_type": "user",
+      "code": "FLEET",
+      "title": "Commercial",
+      "sort_order": 30,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "GOV",
+      "title": "Government Entity",
+      "sort_order": 31,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "TRIBAL",
+      "title": "Tribal Government",
+      "sort_order": 32,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "IND",
+      "title": "Personal Vehicle Owner / Driver",
+      "sort_order": 33,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "STATION",
+      "title": "Alternative Fuel Infrastructure Operator",
+      "sort_order": 34,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "AFP",
+      "title": "Alternative Fuel Producer",
+      "sort_order": 35,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "PURCH",
+      "title": "Alternative Fuel Purchaser",
+      "sort_order": 36,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "MAN",
+      "title": "Alternative Fuel Vehicle (AFV) Manufacturer / Retrofitter",
+      "sort_order": 37,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "MUD",
+      "title": "Multifamily Housing",
+      "sort_order": 38,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "TRANS",
+      "title": "Transit",
+      "sort_order": 39,
+      "help_text": ""
+    },
+    {
+      "category_type": "user",
+      "code": "OTHER",
+      "title": "Other",
+      "sort_order": 99,
+      "help_text": null
+    }
+  ]
+}
